@@ -1,6 +1,6 @@
 buildscript {
     ext {
-        quarkusVersion = '4.0.2'
+        quarkusVersion = '4.0.2.1'
         datafakerVerson = '2.7.0'
     }
 }
