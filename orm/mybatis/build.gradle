@@ -1,6 +1,6 @@
 buildscript {
     ext {
-        h2Version = '2.5.252'
+        h2Version = '2.6.260'
         mybatisVersion = '4.1.0'
     }
 }
