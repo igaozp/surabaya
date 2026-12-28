@@ -1,6 +1,6 @@
 buildscript {
     ext {
-        springbootVersion = '4.2.0'
+        springbootVersion = '4.2.1'
         lombokVersion = '1.18.48'
         junitVersion = '6.1.3'
     }
